@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Annotation profile for Flink MySQL Sync Parent" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../maven/repository-3.8.3/org/projectlombok/lombok/1.18.36/lombok-1.18.36.jar" />
+        </processorPath>
+        <module name="flink-mysql-sync-connector" />
+        <module name="flink-mysql-sync-core" />
+        <module name="flink-mysql-sync-common" />
+        <module name="flink-mysql-sync-starter" />
+      </profile>
+    </annotationProcessing>
+  </component>
+</project>

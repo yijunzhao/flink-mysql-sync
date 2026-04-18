@@ -1,0 +1,298 @@
+2026-03-29 23:15:45.901 [main] ERROR com.example.flink.transform.FieldFilterFunction - Failed to filter fields for event: DataChangeEvent(database=test_db, table=test_table, changeType=INSERT, beforeData=null, afterData={password=secret, name=test, internal_note=note, id=1}, tsMs=null, sourcePosition=null)
+java.lang.NullPointerException: Cannot invoke "java.util.Set.isEmpty()" because "this.excludeFieldSet" is null
+	at com.example.flink.transform.FieldFilterFunction.filterData(FieldFilterFunction.java:100) ~[classes/:?]
+	at com.example.flink.transform.FieldFilterFunction.map(FieldFilterFunction.java:64) ~[classes/:?]
+	at com.example.flink.transform.FieldFilterFunctionTest.testExcludeFieldsFilter(FieldFilterFunctionTest.java:71) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:767) ~[junit-platform-commons-1.11.4.jar:1.11.4]
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$8(TestMethodTestDescriptor.java:217) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:213) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:138) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:68) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:156) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511) ~[?:?]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511) ~[?:?]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141) [junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57) [junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103) [junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85) [junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47) [junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56) [surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184) [surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148) [surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122) [surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.5.2.jar:3.5.2]
+2026-03-29 23:15:46.007 [main] ERROR com.example.flink.transform.FieldFilterFunction - Failed to filter fields for event: DataChangeEvent(database=test_db, table=test_table, changeType=INSERT, beforeData=null, afterData={password=secret, name=test, id=1, email=test@example.com}, tsMs=null, sourcePosition=null)
+java.lang.NullPointerException: Cannot invoke "java.util.Set.isEmpty()" because "this.excludeFieldSet" is null
+	at com.example.flink.transform.FieldFilterFunction.filterData(FieldFilterFunction.java:100) ~[classes/:?]
+	at com.example.flink.transform.FieldFilterFunction.map(FieldFilterFunction.java:64) ~[classes/:?]
+	at com.example.flink.transform.FieldFilterFunctionTest.testIncludeFieldsFilter(FieldFilterFunctionTest.java:37) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:767) ~[junit-platform-commons-1.11.4.jar:1.11.4]
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$8(TestMethodTestDescriptor.java:217) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:213) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:138) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:68) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:156) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511) ~[?:?]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511) ~[?:?]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141) [junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57) [junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103) [junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85) [junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47) [junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56) [surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184) [surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148) [surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122) [surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.5.2.jar:3.5.2]
+2026-03-29 23:15:46.033 [main] ERROR com.example.flink.transform.FieldFilterFunction - Failed to filter fields for event: DataChangeEvent(database=test_db, table=test_table, changeType=INSERT, beforeData=null, afterData={user_email=test@example.com, user_name=test, id=1}, tsMs=null, sourcePosition=null)
+java.lang.NullPointerException: Cannot invoke "java.util.Set.isEmpty()" because "this.excludeFieldSet" is null
+	at com.example.flink.transform.FieldFilterFunction.filterData(FieldFilterFunction.java:100) ~[classes/:?]
+	at com.example.flink.transform.FieldFilterFunction.map(FieldFilterFunction.java:64) ~[classes/:?]
+	at com.example.flink.transform.FieldFilterFunctionTest.testFieldMapping(FieldFilterFunctionTest.java:105) ~[test-classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:767) ~[junit-platform-commons-1.11.4.jar:1.11.4]
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$8(TestMethodTestDescriptor.java:217) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:213) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:138) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:68) ~[junit-jupiter-engine-5.11.4.jar:5.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:156) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511) ~[?:?]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511) ~[?:?]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:160) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:146) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:144) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:143) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:100) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54) ~[junit-platform-engine-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58) ~[junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141) [junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57) [junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103) [junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85) [junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47) [junit-platform-launcher-1.11.4.jar:1.11.4]
+	at org.apache.maven.surefire.junitplatform.LazyLauncher.execute(LazyLauncher.java:56) [surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:184) [surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:148) [surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:122) [surefire-junit-platform-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385) [surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162) [surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507) [surefire-booter-3.5.2.jar:3.5.2]
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495) [surefire-booter-3.5.2.jar:3.5.2]
+2026-03-29 23:15:46.196 [main] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-03-29 23:17:06.047 [main] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-03-29 23:17:06.843 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sourceConfig.hostname: Invalid hostname format
+sourceConfig.hostname: Source hostname is required
+2026-03-29 23:17:06.854 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sourceConfig.port: Port must be between 1 and 65535
+2026-03-29 23:17:06.863 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sourceConfig.databaseList: At least one database must be specified
+2026-03-29 23:17:06.880 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sinkConfig.url: URL must be a valid MySQL JDBC URL
+2026-03-29 23:17:06.890 [main] INFO  com.example.flink.util.ConfigValidator - Configuration validation passed
+2026-03-29 23:17:06.897 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sourceConfig.tableList[0].<list element>: Table must be in format: database.table
+2026-03-29 23:34:59.470 [main] INFO  org.testcontainers.images.PullPolicy - Image pull policy will be performed by: DefaultPullPolicy()
+2026-03-29 23:34:59.497 [main] INFO  org.testcontainers.utility.ImageNameSubstitutor - Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+2026-03-29 23:35:00.235 [main] INFO  org.testcontainers.DockerClientFactory - Testcontainers version: 1.20.1
+2026-03-29 23:35:00.956 [main] INFO  org.testcontainers.dockerclient.DockerMachineClientProviderStrategy - docker-machine executable was not found on PATH ([D:\\Software\\jdk-17.0.12\\bin, C:\\Users\\ThinkPad\\.trae-cn\\tools\\maven\\latest\\bin, C:\\Users\\ThinkPad\\.trae-cn\\tools\\gradle\\latest\\bin, c:\\Users\\ThinkPad\\.trae-cn\\tools\\trae-gopls\\current, c:\\Users\\ThinkPad\\.trae-cn\\sdks\\workspaces\\83cd849a\\versions\\node\\current, c:\\Users\\ThinkPad\\.trae-cn\\sdks\\versions\\node\\current, D:\Software\jdk-17.0.12\bin, C:\Users\ThinkPad\.trae-cn\tools\maven\latest\bin, C:\Users\ThinkPad\.trae-cn\tools\gradle\latest\bin, c:\Users\ThinkPad\.trae-cn\tools\trae-gopls\current, c:\Users\ThinkPad\.trae-cn\sdks\workspaces\83cd849a\versions\node\current, c:\Users\ThinkPad\.trae-cn\sdks\versions\node\current, D:\Program Files\WPS Office\12.1.0.25222\office6, D:\bigdata\hadoop-3.3.6\bin, D:\bigdata\hadoop-3.3.6\sbin, D:\Software\jdk-17.0.12\bin, D:\Software\jdk-17.0.12\jre\bin, C:\Program Files\Microsoft MPI\Bin\, C:\Program Files\Microsoft\jdk-11.0.16.101-hotspot\bin, C:\WINDOWS\system32, C:\WINDOWS, C:\WINDOWS\System32\Wbem, C:\WINDOWS\System32\WindowsPowerShell\v1.0\, C:\WINDOWS\System32\OpenSSH\, C:\Program Files\Python38\Scripts\, C:\Program Files\Python38, %Python37%\Scripts\, %Python37%, C:\Program Files\Python310\Scripts\, C:\Program Files\Python310, C:\Program Files\Python36\Scripts\, C:\Program Files\Python36, C:\Program Files (x86)\Common Files\Intel\Shared Libraries\redist\intel64\compiler, C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\iCLS\, C:\Program Files\Intel\Intel(R) Management Engine Components\iCLS\, C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\DAL, C:\Program Files\Intel\Intel(R) Management Engine Components\DAL, C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\IPT, C:\Program Files\Intel\Intel(R) Management Engine Components\IPT, C:\Program Files\Intel\WiFi\bin\, C:\Program Files\Common Files\Intel\WirelessCommon\, C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common, D:\maven\apache-maven-3.8.3\bin, D:\Software\mysql-8.0.27-winx64\bin, D:\Software\phantomjs-2.1.1-windows\bin, C:\ProgramData\chocolatey\bin, C:\Program Files\nodejs\node_modules\npm, D:\Software\gradle-6.3\bin, C:\Program Files\erl10.6\bin, D:\Software\rocketmq-all-4.9.4-bin-release\bin, D:\Software\mysql-5.7.23-winx64\bin, D:\Software\MinGW-W64\x86_64-8.1.0-release-win32-seh-rt_v6-rev0\mingw64\bin, C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\, C:\Program Files\Microsoft SQL Server\150\Tools\Binn\, D:\Software\GoSDK\go1.19.1.windows-amd64\go\bin, D:\Software\GoSDK\go1.19.1.windows-amd64\gopath\bin, D:\Software\nvm-noinstall, D:\Software\nvm-noinstall\nodejs, C:\Program Files\nodejs\, D:\Software\kafka-eagle-bin-3.0.1\efak-web-3.0.1\bin, D:\Software\SPSS\Statistics\25\JRE\bin, C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\, C:\Program Files\Microsoft SQL Server\160\Tools\Binn\, C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\, C:\Program Files\Microsoft SQL Server\160\DTS\Binn\, C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\, C:\Program Files\Azure Data Studio\bin, C:\Program Files\Git\cmd, .\Library, .\Security\BiSafe, .\Security\Koal, D:\bigdata\spark-3.5.1-bin-hadoop3\bin, D:\bigdata\flink-1.19.1-bin-scala_2.12\bin, C:\Program Files\Microsoft SQL Server\150\Tools\Binn\, C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR, D:\ProgramData\anaconda3, D:\ProgramData\anaconda3\Library\bin, D:\ProgramData\anaconda3\Scripts, D:\ProgramData\anaconda3\Library\usr\bin, D:\Program Files\TortoiseGit\bin, C:\Program Files\TortoiseSVN\bin, C:\TDengine TSDB Enterprise, C:\Program Files\dotnet\, C:\Windows\System32, C:\Users\ThinkPad\AppData\Local\pnpm, C:\Users\ThinkPad\AppData\Local\Microsoft\WindowsApps, C:\Program Files\nodejs\node_modules\npm, C:\Program Files\JetBrains\PyCharm Professional Edition with Anaconda plugin 2020.1.1\bin, C:\Users\ThinkPad\AppData\Local\Programs\Microsoft VS Code\bin, C:\Users\ThinkPad\AppData\Roaming\npm, C:\Users\ThinkPad\AppData\Local\Microsoft\WindowsApps, C:\Program Files\Azure Data Studio\bin, D:\bigdata\scala-2.12.19\bin, C:\Users\ThinkPad\AppData\Local\Programs\Ollama, D:\Software\Ollama, D:\Qt\Qt5.14.2\5.14.2\mingw73_64\bin, D:\Qt6\Tools\CMake_64\bin, D:\Qt6\Tools\Ninja, C:\Users\ThinkPad\.dotnet\tools, c:\Users\ThinkPad\.trae-cn\extensions\vscjava.vscode-java-debug-0.58.5-universal\bundled\scripts\noConfigScripts])
+2026-03-29 23:35:00.981 [main] ERROR org.testcontainers.dockerclient.DockerClientProviderStrategy - Could not find a valid Docker environment. Please check configuration. Attempted configurations were:
+As no valid configuration was found, execution cannot continue.
+See https://java.testcontainers.org/on_failure.html for more details.
+2026-03-29 23:35:01.695 [main] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-03-29 23:35:02.848 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sourceConfig.hostname: Source hostname is required
+sourceConfig.hostname: Invalid hostname format
+2026-03-29 23:35:02.859 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sourceConfig.port: Port must be between 1 and 65535
+2026-03-29 23:35:02.866 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sourceConfig.databaseList: At least one database must be specified
+2026-03-29 23:35:02.875 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sinkConfig.url: URL must be a valid MySQL JDBC URL
+2026-03-29 23:35:02.883 [main] INFO  com.example.flink.util.ConfigValidator - Configuration validation passed
+2026-03-29 23:35:02.890 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sourceConfig.tableList[0].<list element>: Table must be in format: database.table
+2026-03-29 23:35:55.493 [main] INFO  org.testcontainers.DockerClientFactory - Testcontainers version: 1.20.1
+2026-03-29 23:35:56.116 [main] INFO  org.testcontainers.dockerclient.DockerMachineClientProviderStrategy - docker-machine executable was not found on PATH ([D:\\Software\\jdk-17.0.12\\bin, C:\\Users\\ThinkPad\\.trae-cn\\tools\\maven\\latest\\bin, C:\\Users\\ThinkPad\\.trae-cn\\tools\\gradle\\latest\\bin, c:\\Users\\ThinkPad\\.trae-cn\\tools\\trae-gopls\\current, c:\\Users\\ThinkPad\\.trae-cn\\sdks\\workspaces\\83cd849a\\versions\\node\\current, c:\\Users\\ThinkPad\\.trae-cn\\sdks\\versions\\node\\current, D:\Software\jdk-17.0.12\bin, C:\Users\ThinkPad\.trae-cn\tools\maven\latest\bin, C:\Users\ThinkPad\.trae-cn\tools\gradle\latest\bin, c:\Users\ThinkPad\.trae-cn\tools\trae-gopls\current, c:\Users\ThinkPad\.trae-cn\sdks\workspaces\83cd849a\versions\node\current, c:\Users\ThinkPad\.trae-cn\sdks\versions\node\current, D:\Program Files\WPS Office\12.1.0.25222\office6, D:\bigdata\hadoop-3.3.6\bin, D:\bigdata\hadoop-3.3.6\sbin, D:\Software\jdk-17.0.12\bin, D:\Software\jdk-17.0.12\jre\bin, C:\Program Files\Microsoft MPI\Bin\, C:\Program Files\Microsoft\jdk-11.0.16.101-hotspot\bin, C:\WINDOWS\system32, C:\WINDOWS, C:\WINDOWS\System32\Wbem, C:\WINDOWS\System32\WindowsPowerShell\v1.0\, C:\WINDOWS\System32\OpenSSH\, C:\Program Files\Python38\Scripts\, C:\Program Files\Python38, %Python37%\Scripts\, %Python37%, C:\Program Files\Python310\Scripts\, C:\Program Files\Python310, C:\Program Files\Python36\Scripts\, C:\Program Files\Python36, C:\Program Files (x86)\Common Files\Intel\Shared Libraries\redist\intel64\compiler, C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\iCLS\, C:\Program Files\Intel\Intel(R) Management Engine Components\iCLS\, C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\DAL, C:\Program Files\Intel\Intel(R) Management Engine Components\DAL, C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\IPT, C:\Program Files\Intel\Intel(R) Management Engine Components\IPT, C:\Program Files\Intel\WiFi\bin\, C:\Program Files\Common Files\Intel\WirelessCommon\, C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common, D:\maven\apache-maven-3.8.3\bin, D:\Software\mysql-8.0.27-winx64\bin, D:\Software\phantomjs-2.1.1-windows\bin, C:\ProgramData\chocolatey\bin, C:\Program Files\nodejs\node_modules\npm, D:\Software\gradle-6.3\bin, C:\Program Files\erl10.6\bin, D:\Software\rocketmq-all-4.9.4-bin-release\bin, D:\Software\mysql-5.7.23-winx64\bin, D:\Software\MinGW-W64\x86_64-8.1.0-release-win32-seh-rt_v6-rev0\mingw64\bin, C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\, C:\Program Files\Microsoft SQL Server\150\Tools\Binn\, D:\Software\GoSDK\go1.19.1.windows-amd64\go\bin, D:\Software\GoSDK\go1.19.1.windows-amd64\gopath\bin, D:\Software\nvm-noinstall, D:\Software\nvm-noinstall\nodejs, C:\Program Files\nodejs\, D:\Software\kafka-eagle-bin-3.0.1\efak-web-3.0.1\bin, D:\Software\SPSS\Statistics\25\JRE\bin, C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\, C:\Program Files\Microsoft SQL Server\160\Tools\Binn\, C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\, C:\Program Files\Microsoft SQL Server\160\DTS\Binn\, C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\, C:\Program Files\Azure Data Studio\bin, C:\Program Files\Git\cmd, .\Library, .\Security\BiSafe, .\Security\Koal, D:\bigdata\spark-3.5.1-bin-hadoop3\bin, D:\bigdata\flink-1.19.1-bin-scala_2.12\bin, C:\Program Files\Microsoft SQL Server\150\Tools\Binn\, C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR, D:\ProgramData\anaconda3, D:\ProgramData\anaconda3\Library\bin, D:\ProgramData\anaconda3\Scripts, D:\ProgramData\anaconda3\Library\usr\bin, D:\Program Files\TortoiseGit\bin, C:\Program Files\TortoiseSVN\bin, C:\TDengine TSDB Enterprise, C:\Program Files\dotnet\, C:\Windows\System32, C:\Users\ThinkPad\AppData\Local\pnpm, C:\Users\ThinkPad\AppData\Local\Microsoft\WindowsApps, C:\Program Files\nodejs\node_modules\npm, C:\Program Files\JetBrains\PyCharm Professional Edition with Anaconda plugin 2020.1.1\bin, C:\Users\ThinkPad\AppData\Local\Programs\Microsoft VS Code\bin, C:\Users\ThinkPad\AppData\Roaming\npm, C:\Users\ThinkPad\AppData\Local\Microsoft\WindowsApps, C:\Program Files\Azure Data Studio\bin, D:\bigdata\scala-2.12.19\bin, C:\Users\ThinkPad\AppData\Local\Programs\Ollama, D:\Software\Ollama, D:\Qt\Qt5.14.2\5.14.2\mingw73_64\bin, D:\Qt6\Tools\CMake_64\bin, D:\Qt6\Tools\Ninja, C:\Users\ThinkPad\.dotnet\tools, c:\Users\ThinkPad\.trae-cn\extensions\vscjava.vscode-java-debug-0.58.5-universal\bundled\scripts\noConfigScripts])
+2026-03-29 23:35:56.123 [main] ERROR org.testcontainers.dockerclient.DockerClientProviderStrategy - Could not find a valid Docker environment. Please check configuration. Attempted configurations were:
+As no valid configuration was found, execution cannot continue.
+See https://java.testcontainers.org/on_failure.html for more details.
+2026-03-29 23:35:56.673 [main] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-03-29 23:35:57.545 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sourceConfig.hostname: Source hostname is required
+sourceConfig.hostname: Invalid hostname format
+2026-03-29 23:35:57.577 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sourceConfig.port: Port must be between 1 and 65535
+2026-03-29 23:35:57.585 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sourceConfig.databaseList: At least one database must be specified
+2026-03-29 23:35:57.603 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sinkConfig.url: URL must be a valid MySQL JDBC URL
+2026-03-29 23:35:57.611 [main] INFO  com.example.flink.util.ConfigValidator - Configuration validation passed
+2026-03-29 23:35:57.625 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sourceConfig.tableList[0].<list element>: Table must be in format: database.table
+2026-03-29 23:45:57.695 [main] INFO  org.testcontainers.DockerClientFactory - Testcontainers version: 1.20.1
+2026-03-29 23:45:58.281 [main] INFO  org.testcontainers.dockerclient.DockerMachineClientProviderStrategy - docker-machine executable was not found on PATH ([D:\\Software\\jdk-17.0.12\\bin, C:\\Users\\ThinkPad\\.trae-cn\\tools\\maven\\latest\\bin, C:\\Users\\ThinkPad\\.trae-cn\\tools\\gradle\\latest\\bin, c:\\Users\\ThinkPad\\.trae-cn\\tools\\trae-gopls\\current, c:\\Users\\ThinkPad\\.trae-cn\\sdks\\workspaces\\83cd849a\\versions\\node\\current, c:\\Users\\ThinkPad\\.trae-cn\\sdks\\versions\\node\\current, D:\Software\jdk-17.0.12\bin, C:\Users\ThinkPad\.trae-cn\tools\maven\latest\bin, C:\Users\ThinkPad\.trae-cn\tools\gradle\latest\bin, c:\Users\ThinkPad\.trae-cn\tools\trae-gopls\current, c:\Users\ThinkPad\.trae-cn\sdks\workspaces\83cd849a\versions\node\current, c:\Users\ThinkPad\.trae-cn\sdks\versions\node\current, D:\Program Files\WPS Office\12.1.0.25222\office6, D:\bigdata\hadoop-3.3.6\bin, D:\bigdata\hadoop-3.3.6\sbin, D:\Software\jdk-17.0.12\bin, D:\Software\jdk-17.0.12\jre\bin, C:\Program Files\Microsoft MPI\Bin\, C:\Program Files\Microsoft\jdk-11.0.16.101-hotspot\bin, C:\WINDOWS\system32, C:\WINDOWS, C:\WINDOWS\System32\Wbem, C:\WINDOWS\System32\WindowsPowerShell\v1.0\, C:\WINDOWS\System32\OpenSSH\, C:\Program Files\Python38\Scripts\, C:\Program Files\Python38, %Python37%\Scripts\, %Python37%, C:\Program Files\Python310\Scripts\, C:\Program Files\Python310, C:\Program Files\Python36\Scripts\, C:\Program Files\Python36, C:\Program Files (x86)\Common Files\Intel\Shared Libraries\redist\intel64\compiler, C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\iCLS\, C:\Program Files\Intel\Intel(R) Management Engine Components\iCLS\, C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\DAL, C:\Program Files\Intel\Intel(R) Management Engine Components\DAL, C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\IPT, C:\Program Files\Intel\Intel(R) Management Engine Components\IPT, C:\Program Files\Intel\WiFi\bin\, C:\Program Files\Common Files\Intel\WirelessCommon\, C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common, D:\maven\apache-maven-3.8.3\bin, D:\Software\mysql-8.0.27-winx64\bin, D:\Software\phantomjs-2.1.1-windows\bin, C:\ProgramData\chocolatey\bin, C:\Program Files\nodejs\node_modules\npm, D:\Software\gradle-6.3\bin, C:\Program Files\erl10.6\bin, D:\Software\rocketmq-all-4.9.4-bin-release\bin, D:\Software\mysql-5.7.23-winx64\bin, D:\Software\MinGW-W64\x86_64-8.1.0-release-win32-seh-rt_v6-rev0\mingw64\bin, C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\, C:\Program Files\Microsoft SQL Server\150\Tools\Binn\, D:\Software\GoSDK\go1.19.1.windows-amd64\go\bin, D:\Software\GoSDK\go1.19.1.windows-amd64\gopath\bin, D:\Software\nvm-noinstall, D:\Software\nvm-noinstall\nodejs, C:\Program Files\nodejs\, D:\Software\kafka-eagle-bin-3.0.1\efak-web-3.0.1\bin, D:\Software\SPSS\Statistics\25\JRE\bin, C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\, C:\Program Files\Microsoft SQL Server\160\Tools\Binn\, C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\, C:\Program Files\Microsoft SQL Server\160\DTS\Binn\, C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\, C:\Program Files\Azure Data Studio\bin, C:\Program Files\Git\cmd, .\Library, .\Security\BiSafe, .\Security\Koal, D:\bigdata\spark-3.5.1-bin-hadoop3\bin, D:\bigdata\flink-1.19.1-bin-scala_2.12\bin, C:\Program Files\Microsoft SQL Server\150\Tools\Binn\, C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR, D:\ProgramData\anaconda3, D:\ProgramData\anaconda3\Library\bin, D:\ProgramData\anaconda3\Scripts, D:\ProgramData\anaconda3\Library\usr\bin, D:\Program Files\TortoiseGit\bin, C:\Program Files\TortoiseSVN\bin, C:\TDengine TSDB Enterprise, C:\Program Files\dotnet\, C:\Windows\System32, C:\Users\ThinkPad\AppData\Local\pnpm, C:\Users\ThinkPad\AppData\Local\Microsoft\WindowsApps, C:\Program Files\nodejs\node_modules\npm, C:\Program Files\JetBrains\PyCharm Professional Edition with Anaconda plugin 2020.1.1\bin, C:\Users\ThinkPad\AppData\Local\Programs\Microsoft VS Code\bin, C:\Users\ThinkPad\AppData\Roaming\npm, C:\Users\ThinkPad\AppData\Local\Microsoft\WindowsApps, C:\Program Files\Azure Data Studio\bin, D:\bigdata\scala-2.12.19\bin, C:\Users\ThinkPad\AppData\Local\Programs\Ollama, D:\Software\Ollama, D:\Qt\Qt5.14.2\5.14.2\mingw73_64\bin, D:\Qt6\Tools\CMake_64\bin, D:\Qt6\Tools\Ninja, C:\Users\ThinkPad\.dotnet\tools, c:\Users\ThinkPad\.trae-cn\extensions\vscjava.vscode-java-debug-0.58.5-universal\bundled\scripts\noConfigScripts])
+2026-03-29 23:45:58.288 [main] ERROR org.testcontainers.dockerclient.DockerClientProviderStrategy - Could not find a valid Docker environment. Please check configuration. Attempted configurations were:
+As no valid configuration was found, execution cannot continue.
+See https://java.testcontainers.org/on_failure.html for more details.
+2026-03-29 23:45:59.001 [main] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-03-29 23:45:59.963 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sourceConfig.hostname: Source hostname is required
+sourceConfig.hostname: Invalid hostname format
+2026-03-29 23:45:59.970 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sourceConfig.port: Port must be between 1 and 65535
+2026-03-29 23:45:59.980 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sourceConfig.databaseList: At least one database must be specified
+2026-03-29 23:45:59.995 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sinkConfig.url: URL must be a valid MySQL JDBC URL
+2026-03-29 23:46:00.007 [main] INFO  com.example.flink.util.ConfigValidator - Configuration validation passed
+2026-03-29 23:46:00.014 [main] ERROR com.example.flink.util.ConfigValidator - Configuration validation failed:
+sourceConfig.tableList[0].<list element>: Table must be in format: database.table

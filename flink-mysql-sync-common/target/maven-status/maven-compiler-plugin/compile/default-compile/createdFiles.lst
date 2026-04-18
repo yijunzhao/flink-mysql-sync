@@ -1,0 +1,10 @@
+com\example\flink\model\SourcePosition.class
+com\example\flink\exception\SyncException.class
+com\example\flink\model\FieldMapping$FieldMappingBuilder.class
+com\example\flink\model\DataChangeEvent$ChangeType.class
+com\example\flink\common\TraceIdGenerator.class
+com\example\flink\model\DataChangeEvent$DataChangeEventBuilder.class
+com\example\flink\common\Constants.class
+com\example\flink\model\FieldMapping.class
+com\example\flink\model\DataChangeEvent.class
+com\example\flink\model\SourcePosition$SourcePositionBuilder.class
